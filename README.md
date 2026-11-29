@@ -6,7 +6,6 @@ Desde setembro de 2026 toco a [RS Upgrid](https://rsupgrid.com), onde redesenho 
 
 ### Projetos
 
-- **[RS Upgrid](https://rsupgrid.com)**: site do meu negócio, com o redesenho do Dentista 24 Horas Campinas (projeto demonstrativo autorizado pela clínica) e comparação de antes e depois.
 - **[Organizador Financeiro](https://organizadorfinanceiroapp.netlify.app/)**: produto próprio no ar. Landing page de vendas com SEO e app web em React, TypeScript e Tailwind.
 - **[Conversor DOCX para HTML](https://github.com/Renan-Saraiva25/conversor-docx-html-papoca)**: ferramenta em Python que usei na Agência Papoca para acelerar a publicação de conteúdo no WordPress.
 
